@@ -1,0 +1,6 @@
+interface:
+  display_name: "Definir escopo"
+  short_description: "Feche o escopo da tarefa antes de executar"
+  default_prompt: "Use $definir-escopo para mapear e fechar o escopo desta tarefa."
+policy:
+  allow_implicit_invocation: true
